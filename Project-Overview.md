@@ -152,4 +152,4 @@ environmental-monitoring/
 └── tests/
 ```
 # Schedule Page
-[Schedule page]()
+[Schedule page](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/wiki/Project-Schdeule)
