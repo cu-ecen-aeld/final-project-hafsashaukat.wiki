@@ -41,6 +41,12 @@ The project will be completed individually. Each sprint will focus on specific d
 
 The Raspberry Pi must successfully boot the custom Buildroot Linux image, and the BME280 sensor must be connected and accessible through I2C.
 
+### Github Issues
+
+* [Set Up Raspberry Pi 4 Buildroot Environment](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/1) - Complete
+* [Configure I2C Support and Generate Raspberry Pi 4 Linux Image](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/2) - Build complete; final verification pending
+* [Raspberry Pi 4 and BME280 Hardware Bring-Up](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/3) - Pending hardware
+
 # Sprint 2: Driver and Monitoring Application
 
 **Dates:** November 9–15, 2026
@@ -69,6 +75,11 @@ The Raspberry Pi must successfully boot the custom Buildroot Linux image, and th
 ### Sprint Completion Criteria
 
 The userspace monitoring application must successfully retrieve sensor measurements through the custom driver and character device interface and display the readings.
+
+### Github Issues
+
+* [Develop Custom BME280 Linux I2C Driver](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/4) - Open
+* [Develop Environmental Monitoring Application](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/5) - Open
 
 # Sprint 3: Networking and System Integration
 
@@ -99,6 +110,12 @@ The userspace monitoring application must successfully retrieve sensor measureme
 
 A remote computer must be able to connect to the Raspberry Pi through TCP and retrieve environmental measurements collected by the BME280 sensor.
 
+### Github Issues
+
+* [Implement TCP Server and Client](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/6) - Planned
+* [Integrate and Test Complete System](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/7) - Planned
+* [Prepare Final Documentation and Demonstration](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/8) - Planned
+
 ## Final Project Demonstration
 
 **Date:** December 2, 2026
@@ -128,6 +145,10 @@ The final demonstration will showcase the complete Networked Embedded Environmen
 
 # Progress Tracking
 
-Project tasks, development progress, and completed milestones will be tracked through the project's GitHub repository and commit history.
+Project tasks, development progress, and completed milestones will be tracked through the project's GitHub repository, GitHub Issues, and commit history.
+
+Each sprint includes links to its assigned GitHub Issues. Every issue contains a detailed Definition of Done (DoD), dependencies, identified blockers, and a checklist of tasks required for completion.
+
+All project issues are assigned to the individual project developer. Completed issues will be closed once their Definition of Done has been satisfied, while incomplete or blocked tasks will remain open until resolved.
 
 Each sprint will conclude with a working milestone that provides the foundation for the next stage of development. Any issues or delays will be documented and addressed during the following sprint to keep the project on schedule.
