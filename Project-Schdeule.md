@@ -44,8 +44,8 @@ The Raspberry Pi must successfully boot the custom Buildroot Linux image, and th
 ### Github Issues
 
 * [Set Up Raspberry Pi 4 Buildroot Environment](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/1) - Complete
-* [Configure I2C Support and Generate Raspberry Pi 4 Linux Image](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/2) - Build complete; final verification pending
-* [Raspberry Pi 4 and BME280 Hardware Bring-Up](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/3) - Pending hardware
+* [Configure I2C Support and Generate Raspberry Pi 4 Linux Image](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/2) - Complete
+* [Raspberry Pi 4 and BME280 Hardware Bring-Up](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/3) - Complete
 
 # Sprint 2: Driver and Monitoring Application
 
