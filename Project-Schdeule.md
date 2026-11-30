@@ -78,8 +78,8 @@ The userspace monitoring application must successfully retrieve sensor measureme
 
 ### Github Issues
 
-* [Develop Custom BME280 Linux I2C Driver](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/4) - Open
-* [Develop Environmental Monitoring Application](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/5) - Open
+* [Develop Custom BME280 Linux I2C Driver](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/4) - Complete
+* [Develop Environmental Monitoring Application](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/5) - Complete
 
 # Sprint 3: Networking and System Integration
 
