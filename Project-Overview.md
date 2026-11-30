@@ -1,7 +1,7 @@
 # Overview
 The goal of this project is to develop a networked embedded environmental monitoring system using a Raspberry Pi 4 Model B running a custom Buildroot Linux image. The system will communicate with a BME280 environmental sensor over the I2C bus to collect temperature, humidity, and pressure measurements.
 
-A custom Linux I2C device driver will communicate with the sensor and expose the measurements through a character device interface. A userspace C application will periodically retrieve sensor readings, process and log the measurements, and make the collected data remotely accessible through TCP socket communication.
+A custom Linux I2C device driver communicates with the sensor and exposes the measurements through a character device interface. A userspace C application periodically retrieves sensor readings, processes and logs the measurements. A separate TCP server retrieves sensor readings through the character device and makes them remotely accessible to a TCP client.
 
 The project combines embedded Linux development, kernel driver development, hardware interfacing, and network communication in a single system.
 
@@ -15,9 +15,9 @@ The project combines embedded Linux development, kernel driver development, hard
 * Test and document the complete system
 
 ### System Architecture
-The system will consist of a Raspberry Pi 4 connected to a BME280 sensor through the I2C interface. The Raspberry Pi will run a custom Buildroot Linux image containing the required kernel driver and userspace application.
+The system consists of a Raspberry Pi 4 connected to a BME280 sensor through the I2C interface. The Raspberry Pi runs a custom Buildroot Linux image with the required hardware and networking support. The custom kernel driver and userspace applications are built separately and deployed to the Raspberry Pi.
 
-The userspace application will retrieve measurements from the character device and provide them to a remote computer through a TCP connection.
+The environmental monitoring application retrieves measurements from the character device and logs them locally. A separate TCP server independently retrieves measurements from the same character device and provides them to a remote computer through a TCP connection.
 
 ```mermaid
 flowchart TB
@@ -34,24 +34,24 @@ flowchart TB
         subgraph KERNEL["Linux Kernel Space"]
             I2C["I2C Controller<br/>and Linux I2C Subsystem"]
             DRIVER["Custom BME280<br/>I2C Device Driver"]
-            CHR["Character Device<br/>Interface"]
+            CHR["Character Device<br/>/dev/bme280"]
             I2C --> DRIVER --> CHR
         end
 
         subgraph USER["Userspace"]
             APP["Environmental<br/>Monitoring Application"]
-            LOG["Sensor Data Logging"]
-            SERVER["TCP Server"]
+            LOG["CSV Sensor Data Logging"]
+            SERVER["TCP Server<br/>Port 9000"]
             APP --> LOG
-            APP --> SERVER
         end
 
         CHR <-->|"Read sensor data"| APP
+        CHR <-->|"Read sensor data"| SERVER
     end
 
     SENSOR <-->|"I2C communication"| I2C
     PI -.->|"Runs Buildroot Linux"| LINUX
-    SERVER <-->|"TCP connection"| PC
+    SERVER <-->|"TCP over Wi-Fi"| PC
 
     classDef hardware fill:#e8f1ff,stroke:#3478c8,color:#16365c,stroke-width:2px
     classDef kernel fill:#e9f5ec,stroke:#38834a,color:#194b28,stroke-width:1.5px
@@ -108,7 +108,7 @@ These topics provide the foundation for implementing the sensor driver, userspac
 # New Content
 ### Class-Discussed Topics Not Included in Previous Assignments
 * Integrating a physical I2C environmental sensor with a custom Linux device driver
-* Configuring device-tree settings to enable and connect external sensor hardware
+* Configuring Raspberry Pi firmware settings to enable the I2C interface and registering external sensor hardware through the Linux I2C subsystem
 * Integrating a custom kernel driver, character device interface, and userspace application into a complete Buildroot Linux system
 * Applying kernel synchronization techniques to coordinate periodic sensor data collection and access to shared data
 
@@ -116,7 +116,7 @@ These topics provide the foundation for implementing the sensor driver, userspac
 * Understanding the BME280 register map, calibration coefficients, and initialization sequence
 * Implementing the sensor-specific compensation algorithms to convert raw measurements into temperature, humidity, and pressure readings
 * Designing a periodic environmental data collection and logging application
-* Evaluating sensor measurement accuracy and handling sensor communication failures
+* Evaluating sensor measurement plausibility and handling sensor access errors
 * Testing the reliability of remote sensor data transmission in a complete embedded monitoring system
 
 # Source Code Organization
@@ -127,29 +127,39 @@ The repository will contain the following components:
 * **Device Driver**: Custom BME280 I2C kernel driver and character device interface
 * **Application**: Userspace C application for collecting, processing, and logging environmental measurements
 * **Networking**: TCP server and client implementation for remote access to sensor readings
-* **Scripts and Tests**: Build, deployment, and testing scripts
+* **Build and Verification**: Makefiles, documented deployment procedures, and system verification instructions
 * **Documentation**: Project architecture, setup instructions, and testing documentation
 
 **Additional Repository Request**: No additional repositories are requested at this time. All project components will be maintained in the primary project repository
 
 Organized repository structure:
+
 ```text
 environmental-monitoring/
 ├── README.md
+├── .gitignore
 ├── buildroot/
 │   ├── configs/
 │   ├── board/
+│   ├── Config.in
+│   ├── external.mk
 │   └── external.desc
 ├── driver/
+│   ├── Makefile
 │   └── bme280_driver.c
 ├── application/
-│   └── monitor.c
+│   ├── Makefile
+│   └── environmental_monitor.c
 ├── network/
+│   ├── Makefile
 │   ├── server.c
 │   └── client.c
-├── scripts/
-├── docs/
-└── tests/
+└── docs/
+    ├── headless_setup.md
+    ├── integration_verification.md
+    ├── network_protocol.md
+    ├── sprint2_verification.md
+    └── sprint3_verification.md
 ```
 # Schedule Page
-[Schedule page](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/wiki/Project-Schdeule)
+[Schedule page](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/wiki/Project-Schedule)
