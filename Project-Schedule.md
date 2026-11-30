@@ -27,7 +27,7 @@ The project will be completed individually. Each sprint will focus on specific d
 - Build a custom Linux image using Buildroot
 - Boot the Raspberry Pi using the generated image
 - Connect the BME280 environmental sensor to the Raspberry Pi through the I2C interface
-- Configure the device tree to enable I2C communication
+- Configure Raspberry Pi firmware settings to enable I2C communication
 - Verify that the sensor is detected and can be accessed through the I2C interface
 
 ### Deliverables
@@ -112,9 +112,9 @@ A remote computer must be able to connect to the Raspberry Pi through TCP and re
 
 ### Github Issues
 
-* [Implement TCP Server and Client](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/6) - Planned
-* [Integrate and Test Complete System](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/7) - Planned
-* [Prepare Final Documentation and Demonstration](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/8) - Planned
+* [Implement TCP Server and Client](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/6) - Complete
+* [Integrate and Test Complete System](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/7) - Complete
+* [Prepare Final Documentation and Demonstration](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/8) - In Progress
 
 ## Final Project Demonstration
 
@@ -131,6 +131,9 @@ The final demonstration will showcase the complete Networked Embedded Environmen
 - Display and log temperature, humidity, and pressure measurements
 - Demonstrate remote communication between the Raspberry Pi TCP server and a client computer
 - Show that sensor measurements can be requested and retrieved remotely
+- Demonstrate simultaneous local sensor monitoring and remote TCP measurement retrieval
+- Demonstrate basic TCP error handling and successful recovery
+- Verify that environmental measurements are recorded in the CSV log
 
 # Risk Management
 
