@@ -6,7 +6,7 @@ As this was an individual project, I was responsible for the hardware setup, Bui
 
 # Video Outline
 
-TODO: Insert link to final project video
+[Video Demo](https://drive.google.com/file/d/1yMG7BqrJVQroBo4tZxNmZq6m5PTQEVkw/view?usp=sharing)
 
 The video demonstrates:
 
