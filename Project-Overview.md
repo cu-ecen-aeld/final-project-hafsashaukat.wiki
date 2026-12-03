@@ -165,4 +165,4 @@ environmental-monitoring/
 [Schedule page](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/wiki/Project-Schedule)
 
 # Student Video Demo
-[Video Demo](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/wiki/Hafsa-Shaukat-Final-Project-Video)
+[Video demo page](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/wiki/Hafsa-Shaukat-Final-Project-Video)
