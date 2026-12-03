@@ -40,13 +40,13 @@ My most difficult challenges when implementing this project were:
 
 The most important topics I learned from this project were:
 
-- How to configure, build, and deploy a custom embedded Linux operating system using Buildroot.
-- How to configure wireless networking and SSH for headless embedded Linux development.
-- How to develop and deploy a custom Linux I2C kernel driver.
-- How to interpret sensor datasheets and implement sensor initialization and measurement compensation algorithms.
-- How to expose hardware measurements to userspace through a Linux character device interface.
-- How to use kernel mutexes to protect shared hardware resources.
-- How to cross-compile and deploy applications to an embedded ARM64 platform.
-- How to implement TCP socket communication between an embedded system and a remote computer.
-- How to implement periodic data collection, measurement validation, and CSV logging.
-- The importance of incremental development, independent component testing, system integration, and error handling in embedded systems.
+- How to configure, build, and deploy a custom embedded Linux operating system using Buildroot
+- How to configure wireless networking and SSH for headless embedded Linux development
+- How to develop and deploy a custom Linux I2C kernel driver
+- How to interpret sensor datasheets and implement sensor initialization and measurement compensation algorithms
+- How to expose hardware measurements to userspace through a Linux character device interface
+- How to use kernel mutexes to protect shared hardware resources
+- How to cross-compile and deploy applications to an embedded ARM64 platform
+- How to implement TCP socket communication between an embedded system and a remote computer
+- How to implement periodic data collection, measurement validation, and CSV logging
+- The importance of incremental development, independent component testing, system integration, and error handling in embedded systems
