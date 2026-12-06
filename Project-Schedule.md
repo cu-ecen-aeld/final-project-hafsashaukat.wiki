@@ -114,7 +114,7 @@ A remote computer must be able to connect to the Raspberry Pi through TCP and re
 
 * [Implement TCP Server and Client](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/6) - Complete
 * [Integrate and Test Complete System](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/7) - Complete
-* [Prepare Final Documentation and Demonstration](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/8) - In Progress
+* [Prepare Final Documentation and Demonstration](https://github.com/cu-ecen-aeld/final-project-hafsashaukat/issues/8) - Complete
 
 ## Final Project Demonstration
 
