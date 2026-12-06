@@ -1,8 +1,8 @@
 # Overview
 
-My Embedded Environmental Monitoring System will be developed over three sprints, followed by a final project demonstration on December 2, 2026.
+My Embedded Environmental Monitoring System was developed over three sprints with a final project demonstration on December 2, 2026.
 
-The project will be completed individually. Each sprint will focus on specific development milestones, with tasks and deliverables organized to ensure that the hardware, software, and networking components are completed and integrated before the final demonstration.
+The project was completed individually. Each sprint focused on specific development milestones, with tasks and deliverables organized to ensure that the hardware, software, and networking components were completed and integrated before the final demonstration.
 
 # Project Timeline
 
